@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="168028ad83f5221039929780deaad3d5" sys_domain="global" table="pm_program" version="3" view="workspace-cc-workspace-demo-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>da8068ad83f5221039929780deaad3bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>528068ad83f5221039929780deaad3b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>program_manager</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>5e8068ad83f5221039929780deaad3bc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>portfolio</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>5e8068ad83f5221039929780deaad3b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>d28068ad83f5221039929780deaad3ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>phase</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>5a8068ad83f5221039929780deaad3b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>investment_type</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>de8068ad83f5221039929780deaad3ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>primary_goal.strategy</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>568068ad83f5221039929780deaad3b8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>strategic_objectives</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>528068ad83f5221039929780deaad3bc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>d68068ad83f5221039929780deaad3b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>d28068ad83f5221039929780deaad3bd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>priority</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>d28068ad83f5221039929780deaad3b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>5a8068ad83f5221039929780deaad3ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>business_unit</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>de8068ad83f5221039929780deaad3b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>impacted_business_units</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>568068ad83f5221039929780deaad3bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>primary_goal</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>da8068ad83f5221039929780deaad3b8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>goals</element>
+            <position>16</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>d68068ad83f5221039929780deaad3bc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>17</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>5e8068ad83f5221039929780deaad3b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>18</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_id>5a8068ad83f5221039929780deaad3bd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>pm_program</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>168028ad83f5221039929780deaad3d5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>pm_program</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="CC Workspace Demo" source="x_500769_cc_work_0">7bff906d83f5221039929780deaad31c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="CC Workspace Demo">7bff906d83f5221039929780deaad31c</sys_scope>
+            <sys_update_name>sys_ui_section_168028ad83f5221039929780deaad3d5</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Workspace CC Workspace Demo 0" name="workspace-cc-workspace-demo-0">2760ac6d6bf52210ea2e6a283d6d3a94</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="Task">5b7024ad83f5221039929780deaad3eb</ais_search_source>
+        <label>Task</label>
+        <name>Task</name>
+        <order>100</order>
+        <search_context_config display_value="CC Workspace Demo AI Search Configuration">ab60ac6d71f5221059851e06f2ea4d94</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-28 14:52:42</sys_created_on>
+        <sys_id>d37064ad83f5221039929780deaad309</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Task</sys_name>
+        <sys_package display_value="CC Workspace Demo" source="x_500769_cc_work_0">7bff906d83f5221039929780deaad31c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CC Workspace Demo">7bff906d83f5221039929780deaad31c</sys_scope>
+        <sys_update_name>sys_search_filter_d37064ad83f5221039929780deaad309</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-28 14:52:42</sys_updated_on>
+    </sys_search_filter>
+</record_update>

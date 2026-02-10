@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="m2m_search_context_config_search_source">
+    <m2m_search_context_config_search_source action="INSERT_OR_UPDATE">
+        <order>500</order>
+        <search_context_config display_value="CC Workspace Demo - Workspace Search">e360ac6d11f52210cb7c01715a600e95</search_context_config>
+        <source display_value="CC Workspace Demo - pm_program">037024ad83f5221039929780deaad3bb</source>
+        <sys_class_name>m2m_search_context_config_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-28 14:52:41</sys_created_on>
+        <sys_id>c77024ad83f5221039929780deaad3bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="CC Workspace Demo" source="x_500769_cc_work_0">7bff906d83f5221039929780deaad31c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CC Workspace Demo">7bff906d83f5221039929780deaad31c</sys_scope>
+        <sys_update_name>m2m_search_context_config_search_source_c77024ad83f5221039929780deaad3bd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-28 14:52:41</sys_updated_on>
+    </m2m_search_context_config_search_source>
+</record_update>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="a98028ad83f5221039929780deaad35b" sys_domain="global" table="dmn_demand" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e98028ad83f5221039929780deaad35f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Workspace CC Workspace Demo 0" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">a98028ad83f5221039929780deaad35b</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">a98028ad83f5221039929780deaad35e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:51</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>298028ad83f5221039929780deaad376</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Workspace CC Workspace Demo 0" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">a98028ad83f5221039929780deaad35b</sys_ui_form>
+            <sys_ui_section caption="Details" display_value="Details" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">e58028ad83f5221039929780deaad375</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:51</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ad8028ad83f5221039929780deaad397</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Workspace CC Workspace Demo 0" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">a98028ad83f5221039929780deaad35b</sys_ui_form>
+            <sys_ui_section caption="Business Case" display_value="Business Case" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">ed8028ad83f5221039929780deaad37d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:51</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>258028ad83f5221039929780deaad39f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Workspace CC Workspace Demo 0" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">a98028ad83f5221039929780deaad35b</sys_ui_form>
+            <sys_ui_section caption="Financials" display_value="Financials" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">e18028ad83f5221039929780deaad39e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:51</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>bd8028ad83f5221039929780deaad3b3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Workspace CC Workspace Demo 0" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">a98028ad83f5221039929780deaad35b</sys_ui_form>
+            <sys_ui_section caption="Assessment Data" display_value="Assessment Data" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">2d8028ad83f5221039929780deaad3b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:51</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b58028ad83f5221039929780deaad3b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Workspace CC Workspace Demo 0" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">a98028ad83f5221039929780deaad35b</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">758028ad83f5221039929780deaad3b8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:52</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f18028ad83f5221039929780deaad3ca</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Workspace CC Workspace Demo 0" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">a98028ad83f5221039929780deaad35b</sys_ui_form>
+            <sys_ui_section caption="Preferences" display_value="Preferences" name="dmn_demand" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">f98028ad83f5221039929780deaad3bc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:52</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>dmn_demand</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a98028ad83f5221039929780deaad35b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>dmn_demand</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="CC Workspace Demo" source="x_500769_cc_work_0">7bff906d83f5221039929780deaad31c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="CC Workspace Demo">7bff906d83f5221039929780deaad31c</sys_scope>
+            <sys_update_name>sys_ui_form_sections_a98028ad83f5221039929780deaad35b</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:51</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace CC Workspace Demo 0" name="workspace-cc-workspace-demo-0">2760ac6d6bf52210ea2e6a283d6d3a94</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

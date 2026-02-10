@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="168028ad83f5221039929780deaad3d2" sys_domain="global" table="pm_program" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d28068ad83f5221039929780deaad3b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Workspace CC Workspace Demo 0" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d2</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d68068ad83f5221039929780deaad3bf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Workspace CC Workspace Demo 0" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d2</sys_ui_form>
+            <sys_ui_section caption="Dates" display_value="Dates" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">968068ad83f5221039929780deaad3be</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5e8068ad83f5221039929780deaad3dd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Workspace CC Workspace Demo 0" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">168028ad83f5221039929780deaad3d2</sys_ui_form>
+            <sys_ui_section caption="Financials" display_value="Financials" name="pm_program" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">1e8068ad83f5221039929780deaad3dc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>pm_program</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>168028ad83f5221039929780deaad3d2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>pm_program</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="CC Workspace Demo" source="x_500769_cc_work_0">7bff906d83f5221039929780deaad31c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="CC Workspace Demo">7bff906d83f5221039929780deaad31c</sys_scope>
+            <sys_update_name>sys_ui_form_sections_168028ad83f5221039929780deaad3d2</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:54</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace CC Workspace Demo 0" name="workspace-cc-workspace-demo-0">2760ac6d6bf52210ea2e6a283d6d3a94</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

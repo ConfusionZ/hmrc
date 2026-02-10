@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="b980e4ad83f5221039929780deaad3d4" sys_domain="global" table="pm_portfolio" version="3" view="workspace-cc-workspace-demo-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>name</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:52</sys_created_on>
+            <sys_id>7980e4ad83f5221039929780deaad3d6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_portfolio" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">b980e4ad83f5221039929780deaad3d4</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:52</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:52</sys_created_on>
+            <sys_id>7580e4ad83f5221039929780deaad3d7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_portfolio" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">b980e4ad83f5221039929780deaad3d4</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:52</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>portfolio_manager</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:52</sys_created_on>
+            <sys_id>7d80e4ad83f5221039929780deaad3d5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_portfolio" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">b980e4ad83f5221039929780deaad3d4</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:52</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:52</sys_created_on>
+            <sys_id>f180e4ad83f5221039929780deaad3d6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_portfolio" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">b980e4ad83f5221039929780deaad3d4</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:52</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:52</sys_created_on>
+            <sys_id>fd80e4ad83f5221039929780deaad3d6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="pm_portfolio" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">b980e4ad83f5221039929780deaad3d4</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:52</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>portfolio_info.xml</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:52</sys_created_on>
+            <sys_id>f980e4ad83f5221039929780deaad3d7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="Portfolio Information">d1cc38130a0a0b6800ed0432cb4ef146</sys_ui_formatter>
+            <sys_ui_section caption="NULL" display_value="" name="pm_portfolio" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">b980e4ad83f5221039929780deaad3d4</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:52</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>pm_portfolio</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b980e4ad83f5221039929780deaad3d4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>pm_portfolio</sys_name>
+            <sys_overrides display_value="">global</sys_overrides>
+            <sys_package display_value="CC Workspace Demo" source="x_500769_cc_work_0">7bff906d83f5221039929780deaad31c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="CC Workspace Demo">7bff906d83f5221039929780deaad31c</sys_scope>
+            <sys_update_name>sys_ui_section_b980e4ad83f5221039929780deaad3d4</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:52</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Workspace CC Workspace Demo 0" name="workspace-cc-workspace-demo-0">2760ac6d6bf52210ea2e6a283d6d3a94</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="pm_project" version="2" view="workspace-cc-workspace-demo-0">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>pm_project_task.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:47</sys_created_on>
+            <sys_id>3480a4ad83f5221039929780deaad39a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:47</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>1</position>
+            <related_list>REL:c739712773732300aaecfcf2c4f6a7a5</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:47</sys_created_on>
+            <sys_id>7c80a4ad83f5221039929780deaad39a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:47</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>2</position>
+            <related_list>pm_project.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:47</sys_created_on>
+            <sys_id>7080a4ad83f5221039929780deaad39b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:47</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>3</position>
+            <related_list>rm_story.project</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:47</sys_created_on>
+            <sys_id>7480a4ad83f5221039929780deaad39b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:47</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>4</position>
+            <related_list>REL:830f4d71b78c33001326c518ee11a9b3</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:47</sys_created_on>
+            <sys_id>7880a4ad83f5221039929780deaad39b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:47</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>5</position>
+            <related_list>dmn_requirement.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:47</sys_created_on>
+            <sys_id>7c80a4ad83f5221039929780deaad39b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:47</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>6</position>
+            <related_list>REL:1fd44d3383b10100829b45338ef622f4</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7080a4ad83f5221039929780deaad39c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>7</position>
+            <related_list>REL:2af4e2d193611200ea933007f67ffb8b</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7480a4ad83f5221039929780deaad39c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>8</position>
+            <related_list>REL:d2cb9c809f332200598a5bb0657fcf18</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7880a4ad83f5221039929780deaad39c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>9</position>
+            <related_list>REL:ee244c94537260104196ddeeff7b125d</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7c80a4ad83f5221039929780deaad39c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter table="project_funding.task">^ORDERBYfiscal_period.fiscal_start_date_time<item endquery="false" field="" goto="false" newquery="false" operator="ORDERBY" or="false" value="fiscal_period.fiscal_start_date_time"/>
+            </filter>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>10</position>
+            <related_list>project_funding.task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7080a4ad83f5221039929780deaad39d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>11</position>
+            <related_list>planned_task_baseline.top_task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7480a4ad83f5221039929780deaad39d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>12</position>
+            <related_list>project_status.project</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7880a4ad83f5221039929780deaad39d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>13</position>
+            <related_list>risk.task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7c80a4ad83f5221039929780deaad39d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>14</position>
+            <related_list>issue.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7080a4ad83f5221039929780deaad39e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>15</position>
+            <related_list>dmn_decision.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7480a4ad83f5221039929780deaad39e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>16</position>
+            <related_list>project_action.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7880a4ad83f5221039929780deaad39e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>17</position>
+            <related_list>project_change_request.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7c80a4ad83f5221039929780deaad39e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>18</position>
+            <related_list>pm_m2m_project_stakeholder.project</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7080a4ad83f5221039929780deaad39f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>19</position>
+            <related_list>time_card.top_task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7480a4ad83f5221039929780deaad39f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>20</position>
+            <related_list>fm_expense_line.task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7880a4ad83f5221039929780deaad39f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>21</position>
+            <related_list>sn_gf_goal_m2m_relationship.project</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7c80a4ad83f5221039929780deaad39f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Project - Workspace CC Workspace Demo 0" name="pm_project" related_list="NULL" sys_domain="global" view="2760ac6d6bf52210ea2e6a283d6d3a94">7480a4ad83f5221039929780deaad373</list_id>
+            <order_by/>
+            <position>22</position>
+            <related_list>sn_plng_att_core_resource_assignment.task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:48</sys_created_on>
+            <sys_id>7080a4ad83f5221039929780deaad3a0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:48</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>Project - Workspace CC Workspace Demo 0</calculated_name>
+            <filter/>
+            <name>pm_project</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-28 14:52:47</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7480a4ad83f5221039929780deaad373</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Project - Workspace CC Workspace Demo 0</sys_name>
+            <sys_package display_value="CC Workspace Demo" source="x_500769_cc_work_0">7bff906d83f5221039929780deaad31c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="CC Workspace Demo">7bff906d83f5221039929780deaad31c</sys_scope>
+            <sys_update_name>sys_ui_related_pm_project_workspace-cc-workspace-demo-0</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-28 14:52:47</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace CC Workspace Demo 0" name="workspace-cc-workspace-demo-0">2760ac6d6bf52210ea2e6a283d6d3a94</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>

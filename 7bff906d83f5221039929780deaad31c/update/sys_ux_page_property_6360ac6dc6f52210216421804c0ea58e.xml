@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Ribbon Config ID</description>
+        <name>ribbonConfigId</name>
+        <page display_value="CC Workspace Demo">6760ac6d5df522109c9b66d61ac9aeb6</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-28 14:52:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>6360ac6dc6f52210216421804c0ea58e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonConfigId</sys_name>
+        <sys_package display_value="CC Workspace Demo" source="x_500769_cc_work_0">7bff906d83f5221039929780deaad31c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CC Workspace Demo">7bff906d83f5221039929780deaad31c</sys_scope>
+        <sys_update_name>sys_ux_page_property_6360ac6dc6f52210216421804c0ea58e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-28 14:52:29</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_500769_cc_work_0.6760ac6d5df522109c9b66d61ac9aeb6.root.ribbonConfigId</unique_name>
+        <value>2b60ac6d15f522109ed78d10a535308d</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=6360ac6dc6f52210216421804c0ea58e"/>
+</record_update>
